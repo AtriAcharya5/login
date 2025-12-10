@@ -1,0 +1,56 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.newHome{
+    /* background-color: rgb(95, 95, 226); */
+    color: rgb(87, 233, 233);
+    font-weight: 800;
+    font-size: xx-large;
+    margin-top: 40vh;
+    
+    padding-left: 60vh;
+    width: 100vh;
+}
+
+.container{
+   
+    background-color: azure;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: x-large;
+    margin-top: 30vh;
+    margin-left: 70vh;
+    border: 3px solid greenyellow;
+    max-width: 30vw;
+    padding-left: 100px;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    border-radius: 20px;
+    box-shadow: inset(2px 3px 0px);
+}
+.email{
+    border-radius: 20px;
+    font-size: large;
+    font-weight: 200;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: rgb(225, 104, 104);
+    padding-left: 40px;
+}
+.password{
+    border-radius: 20px;
+   font-size: large;
+    font-weight: 200;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+     color: rgb(225, 104, 104);
+     padding-left: 40px;
+}
+.btn{
+    font-size: medium;
+    border-radius: 10px;
+    background-color: rgb(166, 166, 213);
+    padding-left: 10px;
+    padding-right: 10px;
+    margin-left: 70px;
+}
